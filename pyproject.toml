@@ -1,0 +1,58 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "drupal-jsonapi-params"
+version = "0.1.0"
+description = "Query string builder for Drupal's JSON:API — Python port of drupal-jsonapi-params (JS)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "ISC" }
+dependencies = []
+authors = [
+    { name = "Vincenzo Gambino" },
+]
+keywords = [
+    "drupal",
+    "jsonapi",
+    "json-api",
+    "query-string",
+    "query-builder",
+    "drupal-jsonapi",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: ISC License (ISCL)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/VincenzoGambino/drupal-jsonapi-params-python"
+Repository = "https://github.com/VincenzoGambino/drupal-jsonapi-params-python"
+Issues = "https://github.com/VincenzoGambino/drupal-jsonapi-params-python/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "ruff>=0.4",
+    "mypy>=1.10",
+    "build>=1.2",
+    "twine>=5",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/drupal_jsonapi_params"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
